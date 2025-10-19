@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: white;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.navbar-nav {
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+.nav-link {
+  color: black !important;
+  margin: 0 10px;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #0056b3 !important;
+}
+
+.buton {
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+.buton:hover {
+  background-color: #0056b3;
+  color: white;
+}
+
+.colur {
+  background-color: #b51111;
+}
+
+.backclor {
+  background-color: #f3f3f3;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.backgroundclr {
+  background-color: #b9ff66;
+  display: inline;
+}
+
+.bckcol {
+  background-color: #b9ff66;
+}
+
+.blackbb {
+  background-color: black;
+}
+
+.greyback {
+  background-color: #f3f3f3;
+}
+
+.custom-accordion .accordion-item {
+  border-radius: 16px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.custom-accordion .accordion-item.active .accordion-button {
+  background-color: #90ee90;
+  color: #fff;
+  border: none;
+}
+
+.custom-accordion .accordion-item .accordion-button {
+  background-color: #fff;
+  color: #333;
+  border: 1px solid #ddd;
+  transition: background-color 0.3s ease;
+}
+
+.custom-accordion .accordion-item .accordion-button:hover {
+  background-color: #f0f0f0;
+}
+
+.custom-accordion .accordion-button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.custom-accordion .item-number {
+  font-size: 20px;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.custom-accordion .item-title {
+  flex-grow: 1;
+  text-align: left;
+}
+
+.custom-accordion .collapse-icon {
+  font-size: 20px;
+  margin-left: 10px;
+}
+
+.custom-accordion .accordion-body {
+  padding: 15px;
+  border-top: 1px solid #ddd;
+  background-color: #fff;
+}
+
+.size {
+  height: 800px;
+}
+
+.feature-icon {
+  color: white;
+  background-color: #10b981;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  display: inline-block;
+  margin-bottom: 1rem;
+  width: 14rem;
+  height: 3rem;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+.price-card {
+  transition: all 0.3s ease-in-out;
+}
+
+.price-card:hover {
+  transform: translateY(-5px) scale(1.01);
+  box-shadow: 0 0.5rem 1rem rgba(16, 185, 129, 0.25) !important;
+  border-color: var(--primary-color) !important;
+}
+

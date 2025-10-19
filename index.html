@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media.css">
+  <title>PortFolio.Pilot</title>
+</head>
+<body>
+
+  <header class="container-fluid py-5">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img src="images/logo.png.png" alt="logo" height="30px" class="me-2">
+          <h1 class="fs-4 fw-semibold mb-0">Portfolio.Pilot</h1>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobilemenu" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end">
+          <ul class="navbar-nav align-items-lg-center">
+            <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonal</a></li>
+            <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+            <li class="nav-item ms-lg-3">
+              <button class="btn btn-outline-dark bg-success text-light buton" data-bs-toggle="modal" data-bs-target="#signupModal">Start Building Free</button>
+              
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="mobilemenu">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title">
+            <img src="images/logo.png.png" alt="logo" height="30px" class="me-2">
+            <h1 class="fs-4 fw-semibold mb-0">Portfolio.Pilot</h1>
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav align-items-lg-center">
+            <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonal</a></li>
+            <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+            <li class="nav-item ms-lg-3">
+              <button class="btn btn-outline-dark bg-success text-light buton" data-bs-toggle="modal" data-bs-target="#signupModal">Start Building Free</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="container-fluid my-5">
+    <div class="container">
+      <div class="row justify-content-between align-items-center">
+        <div class="col-lg-5 col-12 mb-4 mb-lg-0">
+          <h1 class="fs-1 fw-bold">AI-Powered Portfolios. <br> Effortless. Stunning.</h1>
+          <p class="fs-5 mt-1">Portfolio.Pilot is the fastest way for designers, artists, and photographers to showcase their best work and land their dream clients.</p>
+          <button class="button btn btn-success px-4 py-2 mt-3 me-2" data-bs-toggle="modal" data-bs-target="#signupModal">Start Building for Free</button>
+          <button class="button btn btn-dark px-4 py-2 mt-3">View Templates</button>
+        </div>
+        <div class="col-lg-5 col-12 text-center text-lg-end">
+          <img class="img-fluid" src="images/65eee16c804ecee2ecf75624_illustration-green-flat-ux-ui-translation-implementing-design.webp" alt="Illustration" style="max-height:615px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="py-5 py-md-5 container-fluid">
+    <div class="container container-lg">
+      <div class="text-center mb-5">
+        <span class="text-uppercase fw-semibold" style="color: var(--primary-color);">Creative Intelligence</span>
+        <h2 class="display-5 fw-bold text-dark mt-2">Features that Sell Your Talent</h2>
+        <p class="lead text-muted mx-auto" style="max-width: 600px;">Stop wasting time on code and hosting. Focus 100% on your craft.</p>
+      </div>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+        <div class="col">
+          <div class="card h-100 p-3 shadow-sm border border-success price-card">
+            <i class="fa-brands fa-android fs-2 feature-icon"></i>
+            <div class="card-body p-0">
+              <h5 class="card-title fw-bold">AI Project Curation</h5>
+              <p class="card-text text-muted">Intelligent system analyzes your uploads and suggests the optimal projects to highlight for specific roles.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 p-3 shadow-sm border border-success price-card">
+            <i class="fa-solid fa-photo-film fs-2 feature-icon"></i>
+            <div class="card-body p-0">
+              <h5 class="card-title fw-bold">Rich Media Integration</h5>
+              <p class="card-text text-muted">Flawless embedding for videos (Vimeo/YouTube), interactive 3D models, and high-res image galleries.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 p-3 shadow-sm border border-success price-card">
+            <i class="fa-solid fa-globe feature-icon fs-2"></i>
+            <div class="card-body p-0">
+              <h5 class="card-title fw-bold">Custom Domain & Branding</h5>
+              <p class="card-text text-muted">Use your own domain name and fully customize fonts, colors, and layout without writing a line of code.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 p-3 shadow-sm border border-success price-card">
+            <i class="fa-solid fa-comment feature-icon fs-2"></i>
+            <div class="card-body p-0">
+              <h5 class="card-title fw-bold">Client Feedback Tools</h5>
+              <p class="card-text text-muted">Secure sharing links with password protection and built-in comment/annotation tools for client reviews.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="py-5 py-md-5 bg-light container-fluid">
+    <div class="container container-lg">
+      <div class="text-center mb-5">
+        <span class="text-uppercase fw-semibold" style="color: #10b981;">Voices from the Creative Community</span>
+        <h2 class="display-5 fw-bold text-dark mt-2">Client-Landing Success Stories</h2>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card h-100 p-4 shadow-lg border-0">
+            <p class="card-text fst-italic text-muted">"I was spending hours moving code blocks around. PortfolioPilot built a portfolio that looked 10x better in 15 minutes. I secured a new contract the same week."</p>
+            <div class="d-flex align-items-center mt-3 pt-3 border-top">
+              <img src="https://placehold.co/50x50/374151/f3f4f6?text=LC" alt="Testimonial Mock" class="rounded-circle me-3">
+              <div><h6 class="mb-0 fw-bold">Lena C.</h6><small class="text-muted">Senior UI/UX Designer</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card h-100 p-4 shadow-lg border-0">
+            <p class="card-text fst-italic text-muted">"The AI curation feature is genius. It knows which pieces resonate most with my target audience (gallery owners) and puts them front and center."</p>
+            <div class="d-flex align-items-center mt-3 pt-3 border-top">
+              <img src="https://placehold.co/50x50/4b5563/f3f4f6?text=AM" alt="Testimonial Mock" class="rounded-circle me-3">
+              <div><h6 class="mb-0 fw-bold">Alex M.</h6><small class="text-muted">Contemporary Artist</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4 d-none d-lg-block">
+          <div class="card h-100 p-4 shadow-lg border-0">
+            <p class="card-text fst-italic text-muted">"Finally, a portfolio site that handles high-resolution photography without compromising speed. The SEO tools are straightforward and effective."</p>
+            <div class="d-flex align-items-center mt-3 pt-3 border-top">
+              <img src="https://placehold.co/50x50/1f2937/f3f4f6?text=SR" alt="Testimonial Mock" class="rounded-circle me-3">
+              <div><h6 class="mb-0 fw-bold">Sofia R.</h6><small class="text-muted">Commercial Photographer</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="py-5 py-md-5 container-fluid">
+    <div class="container container-lg">
+      <div class="text-center mb-5">
+        <span class="text-uppercase fw-semibold pricing-highlight">Affordable Power, Premium Presentation</span>
+        <h2 class="display-5 fw-bold text-dark mt-2">Plans Built for Every Creative Career Stage</h2>
+        <p class="lead text-muted mx-auto" style="max-width: 600px;">Start free, launch quickly, and upgrade when your career takes off.</p>
+      </div>
+      <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center">
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow price-card border border-success">
+            <div class="card-header text-center" style="background-color: #10b981;">
+              <h4 class="my-0 fw-normal text-light" style="background-color: #10b981;">Discover</h4>
+            </div>
+            <div class="card-body text-center">
+              <h1 class="card-title pricing-card-title fw-bold" >$0<small class="text-muted fw-light">/mo</small></h1>
+              <ul class="list-unstyled mt-3 mb-4 text-start mx-auto" style="max-width: 250px;">
+                <li><i class="bi bi-check-circle-fill text-success me-2"></i> Unlimited Bandwidth</li>
+                <li><i class="bi bi-check-circle-fill text-success me-2"></i> 10 Projects Max</li>
+                <li><i class="bi bi-check-circle-fill text-success me-2"></i> PortfolioPilot Subdomain</li>
+                <li><i class="bi bi-x-circle-fill text-danger me-2"></i> AI Curation Feature</li>
+              </ul>
+              <a href="#" class="w-100 btn btn-lg btn-outline-emerald btn-outline-success">Start for Free</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-lg price-card border-emerald border border-success">
+            <div class="card-header text-center" style="background-color: #10b981;">
+              <h4 class="my-0 fw-normal text-light" style="background-color: #10b981;">Pro Creator</h4>
+            </div>
+            <div class="card-body text-center">
+              <h1 class="card-title pricing-card-title fw-bold">$18<small class="text-muted fw-light">/mo</small></h1>
+              <ul class="list-unstyled mt-3 mb-4 text-start mx-auto" style="max-width: 250px;">
+                <li><i class="bi bi-check-circle-fill text-success me-2"></i> Unlimited Projects & Storage</li>
+                <li><i class="bi bi-check-circle-fill text-success me-2"></i> <strong>AI Curation Engine</strong></li>
+                <li><i class="bi bi-check-circle-fill text-success me-2"></i> Custom Domain Linking</li>
+                <li><i class="bi bi-check-circle-fill text-success me-2"></i> Client Feedback Tools</li>
+              </ul>
+              <a href="#" class="w-100 btn btn-lg btn-emerald btn-outline-success">Go Pro Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow price-card border border-success">
+            <div class="card-header text-center" style="background-color: #10b981;">
+              <h4 class="my-0 fw-normal text-light" style="background-color: #10b981;">Studio Team</h4>
+            </div>
+            <div class="card-body text-center">
+              <h1 class="card-title pricing-card-title fw-bold">$49<small class="text-muted fw-light">/mo</small></h1>
+              <ul class="list-unstyled mt-3 mb-4 text-start mx-auto" style="max-width: 250px;">
+                <li><i class="bi bi-check-circle-fill text-success me-2"></i> Up to 5 Collaborators</li>
+                <li><i class="bi bi-check-circle-fill text-success me-2"></i> Shared Asset Library</li>
+                <li><i class="bi bi-check-circle-fill text-success me-2"></i> Advanced User Roles</li>
+                <li><i class="bi bi-check-circle-fill text-success me-2"></i> Dedicated Onboarding</li>
+              </ul>
+              <a href="#" class="w-100 btn btn-lg btn-outline-success">Get Team Access</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta" class="py-5">
+    <div class="container container-lg text-center p-5" style="background-color: #10b981;">
+      <h2 class="display-5 fw-bold mb-3 text-light" style="background-color: #10b981;">Your Next Client is Waiting.</h2>
+      <p class="lead mb-4 text-light" style="background-color: #10b981;">Launch your professional portfolio in minutes, not weeks. Start creating today.</p>
+      <a href="#pricing" class="btn btn-lg btn-light fw-bold shadow-lg" style="color: #10b981;" data-bs-toggle="modal" data-bs-target="#signupModal">Build My Portfolio Now</a>
+    </div>
+  </section>
+
+  <footer class="py-3 mt-auto border-top text-center text-muted">
+    <div class="container container-lg">
+      <p class="mb-0">&copy; 2025 PortfolioPilot Studios. All rights reserved. | <a href="#" class="text-muted text-decoration-none">Legal & Terms</a></p>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="signupModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header border-0 pb-0">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center px-4 pb-4">
+          <div class="mb-3">
+            <i class="bi bi-rocket-takeoff-fill" style="font-size: 2.5rem; color: #10b981;"></i>
+          </div>
+          <h3 class="modal-title mb-3 fw-bold">Launch Your Portfolio in Minutes</h3>
+          <p class="text-muted mb-4">Join thousands of creators. Free forever. No credit card needed.</p>
+          <div class="mb-4">
+            <input type="email" class="form-control form-control-lg" placeholder="Enter your email" />
+          </div>
+          <button class="btn btn-emerald w-100 py-3 fw-semibold mb-3">Create My Free Portfolio</button>
+          <p class="small text-muted mb-0">
+            By signing up, you agree to our <a href="#" class="text-decoration-none">Terms</a> and <a href="#" class="text-decoration-none">Privacy Policy</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
